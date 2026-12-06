@@ -87,6 +87,26 @@
   ],
   "Function": [
     {
+      "category": "CustomEffects_Player",
+      "name": "Sadbor Long",
+      "description": "Joget Sadbor Lama",
+      "id": "sadbor_long",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Sadbor Dance (Short)",
+      "description": "JogetSadborShort",
+      "id": "sadbor_short",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "CustomEffects_Generic",
       "name": "Lighning Strike (Petir)",
       "description": "Petir",
