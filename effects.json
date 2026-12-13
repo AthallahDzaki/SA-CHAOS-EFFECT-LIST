@@ -87,6 +87,96 @@
   ],
   "Function": [
     {
+      "category": "NPCs",
+      "name": "Giant Vehicles",
+      "description": "Giant Vehicles",
+      "id": "giant_vehicles",
+      "exclusive": {
+        "status": true,
+        "effectToExclusive": [
+          {
+            "name": "tiny_vehicles",
+            "delay": 30000
+          }
+        ]
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Tiny Vehicles",
+      "description": "Tiny Vehicles",
+      "id": "tiny_vehicles",
+      "exclusive": {
+        "status": true,
+        "effectToExclusive": [
+          {
+            "name": "giant_vehicles",
+            "delay": 30000
+          }
+        ]
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Big Peds",
+      "description": "Big Peds",
+      "id": "giant_peds",
+      "exclusive": {
+        "status": true,
+        "effectToExclusive": [
+          {
+            "name": "tiny_peds",
+            "delay": 30000
+          }
+        ]
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "Tiny Peds",
+      "description": "Tiny Peds",
+      "id": "tiny_peds",
+      "exclusive": {
+        "status": true,
+        "effectToExclusive": [
+          {
+            "name": "giant_peds",
+            "delay": 30000
+          }
+        ]
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Bass Shock Wave",
+      "description": "Bass Shock Wave",
+      "id": "bass_shockwave",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Spinning CJ",
+      "description": "Spinning CJ",
+      "id": "spinning_cj",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Sleeping CJ",
+      "description": "CJ Tidur",
+      "id": "cj_sleep",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "CustomEffects_Player",
       "name": "Sadbor Long",
       "description": "Joget Sadbor Lama",
