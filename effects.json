@@ -246,6 +246,97 @@
             "exclusive": false
         },
         {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Acak Tombol (△ ○ × □ L1 R1 L2 R2)",
+            "description": "shuffle_keys",
+            "id": "shuffle_keys",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Tombol Normal",
+            "description": "keys_normal",
+            "id": "keys_normal",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Balik Arah Gerak 360° (Mirror)",
+            "description": "mirror_movement",
+            "id": "mirror_movement",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Arah Gerak Normal",
+            "description": "mirror_normal",
+            "id": "mirror_normal",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Reset Semua Kontrol",
+            "description": "controls_normal",
+            "id": "controls_normal",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Auto Sliding (○, 10f)",
+            "description": "auto_sliding",
+            "id": "auto_sliding",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Auto Shoot (□, 12f)",
+            "description": "auto_shoot",
+            "id": "auto_shoot",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Auto Pass (×, 8f)",
+            "description": "auto_pass",
+            "id": "auto_pass",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Auto Through (△, 10f)",
+            "description": "auto_through",
+            "id": "auto_through",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Full Power Shoot (□ 100%)",
+            "description": "full_power_shoot",
+            "id": "full_power_shoot",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Full Power Pass (× 100%)",
+            "description": "full_power_pass",
+            "id": "full_power_pass",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Full Power Upper Pass (○ 100%)",
+            "description": "full_power_upper_pass",
+            "id": "full_power_upper_pass",
+            "exclusive": false
+        },
+        {
+            "category": "Control Chaos (PES 13 Only)",
+            "name": "Full Power Through (△ 100%)",
+            "description": "full_power_through",
+            "id": "full_power_through",
+            "exclusive": false
+        },
+        {
             "category": "Utility & Timer",
             "name": "Random Chaos Effect",
             "description": "random",
