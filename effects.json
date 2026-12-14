@@ -87,6 +87,36 @@
   ],
   "Function": [
     {
+      "category": "CustomEffects_Generic",
+      "name": "Spawn BGN",
+      "description": "Spawn BGN",
+      "id": "spawn_bgn",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Spawn Sawit",
+      "description": "Spawn Sawit",
+      "id": "spawn_sawit",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Struck By MBG",
+      "description": "Tabrak MBG",
+      "id": "struck_by_mbg",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "NPCs",
       "name": "Giant Vehicles",
       "description": "Giant Vehicles",
