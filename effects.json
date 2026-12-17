@@ -88,6 +88,16 @@
   "Function": [
     {
       "category": "CustomEffects_Generic",
+      "name": "Got Jailed",
+      "description": "Got Jailed",
+      "id": "jail",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
       "name": "Spawn BGN",
       "description": "Spawn BGN",
       "id": "spawn_bgn",
