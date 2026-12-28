@@ -88,6 +88,126 @@
   "Function": [
     {
       "category": "CustomEffects_Generic",
+      "name": "-100 FPS",
+      "description": "Decrease100FPS",
+      "id": "fps_decrease_100",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "+100 FPS",
+      "description": "Increase100FPS",
+      "id": "fps_increase_100",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "-50 FPS",
+      "description": "Decrease50FPS",
+      "id": "fps_decrease_50",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "+50 FPS",
+      "description": "Increase50FPS",
+      "id": "fps_increase_50",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Reset FPS",
+      "description": "ResetFPS",
+      "id": "fps_reset",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "NPCs",
+      "name": "+10 FPS",
+      "description": "Increase10FPS",
+      "id": "fps_increase_10",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "-10 FPS",
+      "description": "Decrease10FPS",
+      "id": "fps_decrease_10",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "+1 FPS",
+      "description": "AddFPS",
+      "id": "fps_increase",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "- 1 FPS",
+      "description": "DecreaseFPS",
+      "id": "fps_decrease",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Set FPS to 100",
+      "description": "SetFPS100",
+      "id": "fps_set_100",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Set to 1 FPS",
+      "description": "SetFPSTo1",
+      "id": "fps_1",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Spawn Special Enemy",
+      "description": "SpawnSpecialEnemy",
+      "id": "spawn_special_enemy",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
       "name": "Got Jailed",
       "description": "Got Jailed",
       "id": "jail",
