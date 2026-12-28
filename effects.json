@@ -88,6 +88,26 @@
   "Function": [
     {
       "category": "CustomEffects_Generic",
+      "name": "Box Rain",
+      "description": "BoxRain",
+      "id": "box_rain",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "The Flash",
+      "description": "TheFlash",
+      "id": "the_flash",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
       "name": "-100 FPS",
       "description": "Decrease100FPS",
       "id": "fps_decrease_100",
