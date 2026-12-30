@@ -87,6 +87,186 @@
   ],
   "Function": [
     {
+      "category": "CustomEffects_Player",
+      "name": "Explosive Bullets",
+      "description": "ExplosiveBullets",
+      "id": "explosive_bullets",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Nuclear Bomb",
+      "description": "NuclearBomb",
+      "id": "nuclear_bomb",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Drunk",
+      "description": "DrunkPlayer",
+      "id": "drunk_player",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Vehicle",
+      "name": "Detach Random Wheel",
+      "description": "DetachRandomWheel",
+      "id": "detach_random_wheel",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Vehicle",
+      "name": "Oh No, My Wheels!",
+      "description": "DetachAllWheels",
+      "id": "oh_no_my_wheel",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Jumpscare",
+      "description": "Jumpscare",
+      "id": "jumpscare",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Fake Fatal Error",
+      "description": "FakeFatalError",
+      "id": "fake_fatal_error",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Alien Abduction (Diculik Alien)",
+      "description": "AlienAbduction",
+      "id": "alien_abduction",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Hujan Sawit",
+      "description": "HujanSawit",
+      "id": "hujan_sawit",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Hujan Pisang",
+      "description": "HujanPisang",
+      "id": "hujan_pisang",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Freeze Player (Jadi Es)",
+      "description": "FreezePlayer",
+      "id": "freeze_player",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Half-Life Movement",
+      "description": "HalfLifeMovement",
+      "id": "freeman_movement",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Vehicle",
+      "name": "Groovy Vehicle",
+      "description": "GroovyVehicle",
+      "id": "groovy_vehicle",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Vehicle",
+      "name": "Groovy Vehicle (Spin)",
+      "description": "GroovyVehicleSpin",
+      "id": "groovy_vehicle_spin",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Spinning CJ (Slow)",
+      "description": "SpinningCJSlow",
+      "id": "cj_spinning_slow",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Sholat",
+      "description": "Sholat",
+      "id": "sholat",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Generic",
+      "name": "Spawn Kopdes",
+      "description": "SpawnKopdes",
+      "id": "spawn_kopdes",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
+      "name": "Reset Skin To CJ",
+      "description": "ResetPlayerSkin",
+      "id": "reset_player_skin",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "CustomEffects_Generic",
       "name": "Box Rain",
       "description": "BoxRain",
