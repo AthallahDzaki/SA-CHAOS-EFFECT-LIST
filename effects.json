@@ -88,6 +88,16 @@
   "Function": [
     {
       "category": "CustomEffects_Player",
+      "name": "Struck by Train",
+      "description": "StruckByTrain",
+      "id": "struck_by_train",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "CustomEffects_Player",
       "name": "Explosive Bullets",
       "description": "ExplosiveBullets",
       "id": "explosive_bullets",
