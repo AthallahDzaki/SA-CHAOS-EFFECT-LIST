@@ -87,6 +87,16 @@
   ],
   "Function": [
     {
+      "category": "CustomEffects_Generic",
+      "name": "Firework",
+      "description": "FireworkNEWYEAR",
+      "id": "firework",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "CustomEffects_Player",
       "name": "Struck by Train",
       "description": "StruckByTrain",
