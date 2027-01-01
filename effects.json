@@ -1,6 +1,46 @@
 {
   "Function": [
     {
+      "category": "Set-Piece",
+      "name": "Tendangan Bebas (Musuh)",
+      "description": "free_kick_enemy",
+      "id": "free_kick_enemy",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "Wasit & Kartu",
+      "name": "Foul (Musuh)",
+      "description": "foul_enemy",
+      "id": "foul_enemy",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "Wasit & Kartu",
+      "name": "Kartu Merah (Musuh)",
+      "description": "red_card_enemy",
+      "id": "red_card_enemy",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
+      "category": "Wasit & Kartu",
+      "name": "Kartu Kuning (Musuh)",
+      "description": "yellow_card_enemy",
+      "id": "yellow_card_enemy",
+      "exclusive": {
+        "status": false,
+        "effectToExclusive": []
+      }
+    },
+    {
       "category": "System",
       "name": "Restart Game",
       "description": "RestartGame",
@@ -22,7 +62,7 @@
     },
     {
       "category": "Wasit & Kartu",
-      "name": "Foul (Pelanggaran)",
+      "name": "Foul",
       "description": "foul",
       "id": "foul",
       "exclusive": {
@@ -102,7 +142,7 @@
     },
     {
       "category": "Set-Piece",
-      "name": "Tendangan Bebas",
+      "name": "Tendangan Bebas (Team)",
       "description": "free_kick",
       "id": "free_kick",
       "exclusive": {
@@ -132,9 +172,9 @@
     },
     {
       "category": "Gol & Match",
-      "name": "Gol Home",
-      "description": "goal_home",
-      "id": "goal_home",
+      "name": "Gol",
+      "description": "goal",
+      "id": "goal",
       "exclusive": {
         "status": false,
         "effectToExclusive": []
@@ -142,9 +182,9 @@
     },
     {
       "category": "Gol & Match",
-      "name": "Gol Away",
-      "description": "goal_away",
-      "id": "goal_away",
+      "name": "Gol Enemy",
+      "description": "goal_enemy",
+      "id": "goal_enemy",
       "exclusive": {
         "status": false,
         "effectToExclusive": []
