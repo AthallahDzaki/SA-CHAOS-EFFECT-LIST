@@ -152,16 +152,6 @@
     },
     {
       "category": "Gol & Match",
-      "name": "Gol (Auto)",
-      "description": "goal",
-      "id": "goal",
-      "exclusive": {
-        "status": false,
-        "effectToExclusive": []
-      }
-    },
-    {
-      "category": "Gol & Match",
       "name": "Gol Bunuh Diri",
       "description": "own_goal",
       "id": "own_goal",
@@ -175,16 +165,6 @@
       "name": "Gol",
       "description": "goal",
       "id": "goal",
-      "exclusive": {
-        "status": false,
-        "effectToExclusive": []
-      }
-    },
-    {
-      "category": "Gol & Match",
-      "name": "Gol Enemy",
-      "description": "goal_enemy",
-      "id": "goal_enemy",
       "exclusive": {
         "status": false,
         "effectToExclusive": []
